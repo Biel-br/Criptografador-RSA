@@ -1,0 +1,6 @@
+
+# Utilidades matemáticas permitidas
+sympy
+
+# Opcional: para uma interface CLI elegante
+click
